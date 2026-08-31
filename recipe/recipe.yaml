@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "3.5.0"
+  version: "3.5.1"
 
 package:
   name: vorpy3
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/v/vorpy3/vorpy3-${{ version }}.tar.gz
-  sha256: 194c05674eda31217c737d197c7303aa960a89f4449b7035cadb4b96f979779e
+  sha256: 08dd9a4b9eb582f7dccf5062f095deffdf78431fcaf8b732415612ab0fd313cf
 
 build:
   number: 0
